@@ -1,0 +1,7 @@
+
+<div>
+    <button [class.active]="selected" (click)="onselectuser()">
+        <img [src]="imagepath"alt="{{ user.id }}"/>
+        <span>{{ user.name }}</span>
+    </button>
+</div>
